@@ -8,11 +8,11 @@ A complete, modular, tested repository covering **Python & SQL Database Engineer
 
 | Field | Value |
 | :--- | :--- |
-| **Full Name** | `[CANDIDATE_FULL_NAME]` |
-| **Email** | `[CANDIDATE_EMAIL]` |
-| **GitHub Profile** | `[https://github.com/YOUR_USERNAME]` |
-| **LinkedIn Profile** | `[https://linkedin.com/in/YOUR_PROFILE]` |
-| **Degree** | B.Tech in Computer Science (`[GRADUATION_YEAR]`, `[UNIVERSITY_NAME]`) |
+| **Full Name** | `[PUVVADA YOGENDRA GUPTHA]` |
+| **Email** | `[Puvvadayogendraguptha@gmail.com]` |
+| **GitHub Profile** | `[https://github.com/theyogendra]` |
+| **LinkedIn Profile** | `[https://www.linkedin.com/in/puvvada-yogendra/]` |
+| **Degree** | B.Tech in Computer Science (`[2025]`, `[Kalasalingam university]`) |
 | **Target Role** | AI Security Engineer Trainee — AccuKnox |
 
 ---
