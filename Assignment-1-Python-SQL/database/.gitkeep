@@ -1,0 +1,1 @@
+# Keeps the database directory tracked in Git. Runtime *.db files are gitignored.

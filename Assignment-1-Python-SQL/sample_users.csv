@@ -1,0 +1,17 @@
+name,email
+Aarav Sharma,aarav.sharma@example.com
+Priya Nair,PRIYA.NAIR@EXAMPLE.COM
+Rohan Kulkarni,  rohan.kulkarni@example.org  
+Meera Iyer,meera.iyer@example.edu
+Vikram Patel,aarav.sharma@example.com
+Ananya Deshmukh,ananya.deshmukh@example.com
+Priya Duplicate,priya.nair@example.com
+,missing.name@example.com
+Missing Email,
+Invalid Email User,not-an-email
+Bad Domain User,user@invalid
+Spaces User,user name@example.com
+Double Dot User,user@example..com
+Kabir Mehta,kabir.mehta@example.net
+Neha Gupta,neha.gupta@example.co.in
+Siddharth Rao,siddharth.rao@example.com

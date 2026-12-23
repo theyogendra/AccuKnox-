@@ -1,0 +1,27 @@
+{
+  "_metadata": {
+    "source_type": "LOCAL_MOCK_DATA",
+    "description": "Synthetic student test-score dataset provided for deterministic offline execution and testing. Not fetched from a live external student-records API.",
+    "score_scale": {
+      "min": 0,
+      "max": 100
+    }
+  },
+  "students": [
+    {"student_id": "STU-001", "name": "Aarav Sharma", "score": 88.5},
+    {"student_id": "STU-002", "name": "Priya Nair", "score": 94.0},
+    {"student_id": "STU-003", "name": "Rohan Kulkarni", "score": 76.5},
+    {"student_id": "STU-004", "name": "Meera Iyer", "score": 82.0},
+    {"student_id": "STU-005", "name": "Vikram Patel", "score": 69.5},
+    {"student_id": "STU-006", "name": "Ananya Deshmukh", "score": 91.0},
+    {"student_id": "STU-007", "name": "Kabir Mehta", "score": 79.0},
+    {"student_id": "STU-008", "name": "Neha Gupta", "score": 85.5},
+    {"student_id": "STU-009", "name": "Siddharth Rao", "score": 72.0},
+    {"student_id": "STU-010", "name": "Diya Menon", "score": 96.0},
+    {"student_id": "STU-002", "name": "Priya Nair", "score": 90.0},
+    {"student_id": "STU-011", "name": "Arjun Verma", "score": null},
+    {"student_id": "STU-012", "name": "Sneha Joshi", "score": 105.0},
+    {"student_id": "STU-013", "name": "Karan Malhotra", "score": -4.0},
+    {"student_id": "STU-014", "name": "", "score": 80.0}
+  ]
+}
