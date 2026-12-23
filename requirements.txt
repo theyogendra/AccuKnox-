@@ -1,0 +1,8 @@
+# Core runtime dependencies
+requests>=2.31.0,<3.0.0
+pandas>=2.2.0,<4.0.0
+matplotlib>=3.8.0,<4.0.0
+
+# Testing and code quality
+pytest>=8.0.0,<10.0.0
+ruff>=0.6.0,<1.0.0

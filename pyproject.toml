@@ -1,0 +1,16 @@
+[tool.pytest.ini_options]
+testpaths = ["Assignment-1-Python-SQL/tests"]
+pythonpath = ["Assignment-1-Python-SQL"]
+addopts = "-v --tb=short"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+src = ["Assignment-1-Python-SQL"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "B", "UP", "N"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"Assignment-1-Python-SQL/tests/*" = ["S101"]
